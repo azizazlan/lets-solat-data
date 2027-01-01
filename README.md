@@ -21,5 +21,5 @@ Tarikh Miladi,Tarikh Hijri,Hari,Imsak,Subuh,Syuruk,Zohor,Asar,Maghrib,Isyak
 
 - UTF-8 BOM on the header line
 - Dates `DD-MMM-YYYY` using English month abbreviations (`01-Jan-2027`)
-- Hijri date with spaces (`22 Rajab 1448H`)
+- Hijri date `DD-MMM-YYYY` using JAKIM month abbreviations (`22-Rej-1448`), same as the 2026 file
 - 24-hour times without am/pm (`5:54`, `13:19`)
